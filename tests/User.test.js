@@ -16,9 +16,7 @@ describe('User', () => {
 
   // Pengujian getInfo
   test('should return formatted user information', () => {
-    expect(user.getInfo()).toBe(
-      'Ihsan (ihsan@gmail.com), 21 tahun'
-    );
+    expect(user.getInfo()).toBe('Ihsan (ihsan@gmail.com), 21 tahun');
   });
 
   // Pengujian isAdult
@@ -40,15 +38,11 @@ describe('User', () => {
   });
 
   test('should throw error when email is empty', () => {
-    expect(() => user.updateEmail('')).toThrow(
-      'Email tidak valid'
-    );
+    expect(() => user.updateEmail('')).toThrow('Email tidak valid');
   });
 
   test('should throw error when email is null', () => {
-    expect(() => user.updateEmail(null)).toThrow(
-      'Email tidak valid'
-    );
+    expect(() => user.updateEmail(null)).toThrow('Email tidak valid');
   });
 
   test('should throw error when email has no @ symbol', () => {
